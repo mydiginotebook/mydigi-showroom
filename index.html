@@ -1,267 +1,359 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101522">
-<title>MYDIGI | Luxury Digital Service Showroom</title>
-<meta name="description" content="Explore MYDIGI digital services, apps, practical skill training, construction support and remote solutions.">
-<meta name="robots" content="index, follow">
+<title>MYDIGI | Digital Service Showroom</title>
+<meta name="description" content="MYDIGI online digital services, business solutions, construction support, learning and skills. Explore services and enquire on WhatsApp.">
 <link rel="canonical" href="https://mydiginotebook.github.io/mydigi-showroom/">
+<meta property="og:title" content="MYDIGI | Digital Service Showroom">
+<meta property="og:description" content="One digital showroom. Multiple solutions. Explore MYDIGI services.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="MYDIGI | Online Service Showroom">
-<meta property="og:description" content="Digital services, smart tools and practical skills — all in one online showroom.">
-<meta property="og:url" content="https://mydiginotebook.github.io/mydigi-showroom/">
-<meta property="og:site_name" content="MYDIGI">
-<meta name="twitter:card" content="summary">
 
 <style>
 :root{
---bg:#101522;--panel:#192233;--panel2:#202c40;
---gold:#d7b56d;--gold2:#f2dba5;--white:#f5f3ed;
---muted:#aab4c5;--line:#344157;--green:#20b66b;
+  --bg:#0b1020;
+  --panel:#131c30;
+  --panel2:#18243b;
+  --gold:#d9b66d;
+  --gold2:#f2d99d;
+  --white:#f7f5ef;
+  --muted:#aab4c6;
+  --line:rgba(255,255,255,.11);
+  --green:#25d366;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
-a{color:inherit}
-.wrap{max-width:1120px;margin:auto;padding:0 18px}
-.topbar{background:#0b101a;border-bottom:1px solid #29364b;padding:12px 0}
-.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-size:20px;font-weight:900;letter-spacing:4px;color:var(--gold2)}
-.topnote{color:var(--muted);font-size:11px;letter-spacing:1px}
-header{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#5b4b2e55,transparent 38%),linear-gradient(125deg,#111a2a,#202c40 60%,#101522);border-bottom:1px solid #78633b;padding:65px 0 58px}
-header:after{content:"";position:absolute;width:320px;height:320px;right:-100px;bottom:-180px;border:1px solid #d7b56d55;border-radius:50%;box-shadow:0 0 0 30px #d7b56d0b,0 0 0 65px #d7b56d08}
-.hero{position:relative;z-index:1;max-width:760px}
-.eyebrow,.section-kicker{color:var(--gold2);font-size:11px;letter-spacing:3px;font-weight:bold;text-transform:uppercase}
-h1{font-size:clamp(36px,7vw,64px);line-height:1.08;letter-spacing:-1.5px;margin:15px 0}
-.gold{color:var(--gold2)}
-.hero p{max-width:660px;color:#c6cfdd;font-size:16px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:800;transition:.2s;border:1px solid transparent}
-.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
-.btn-gold{background:linear-gradient(135deg,#f0d99e,#c39a4c);color:#171d29;box-shadow:0 6px 22px #d7b56d25}
-.btn-outline{border-color:#9c875c;color:var(--gold2);background:#ffffff08}
-.btn-whatsapp{background:var(--green);color:white;box-shadow:0 5px 18px #20b66b30}
-.hero-bottom{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.hero-bottom span{border:1px solid #ffffff22;background:#ffffff09;padding:7px 12px;border-radius:30px;font-size:11px;color:#dce3ed}
-section{scroll-margin-top:20px}
-main{padding:32px 0 55px}
-.intro{background:linear-gradient(120deg,#202c40,#172132);border:1px solid #44516a;border-radius:16px;padding:25px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.intro h2{margin:0 0 8px;color:var(--gold2);font-size:23px}
-.intro p{color:var(--muted);margin:4px 0}
-.intro-actions{display:flex;flex-wrap:wrap;gap:10px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:38px 0 18px}
-.section-head h2{font-size:25px;margin:0;color:var(--white)}
-.section-head p{color:var(--muted);font-size:13px;margin:4px 0 0}
-.filters{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
-.filters button{border:1px solid #43516a;background:#192233;color:#dce3ed;padding:10px 17px;border-radius:30px;font-weight:bold;font-size:12px;cursor:pointer;transition:.2s}
-.filters button:hover{border-color:var(--gold)}
-.filters button.active{background:var(--gold);color:#172031;border-color:var(--gold)}
-.service-count{color:var(--muted);font-size:12px;margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:17px}
-.card{position:relative;overflow:hidden;background:linear-gradient(155deg,#202c40,#151e2d);border:1px solid #344157;border-radius:14px;display:flex;flex-direction:column;min-height:310px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.card:hover{transform:translateY(-5px);border-color:#b99b5e;box-shadow:0 12px 35px #0006}
-.card-art{height:116px;position:relative;overflow:hidden;background:linear-gradient(135deg,#263c58,#111a2a);border-bottom:1px solid #344157}
-.card-art img{width:100%;height:100%;object-fit:cover;display:block;opacity:.78;transition:transform .5s}
-.card:hover .card-art img{transform:scale(1.06)}
-.card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#111a2a99,transparent 75%);pointer-events:none}
-.art-label{position:absolute;z-index:1;left:14px;bottom:10px;font-size:10px;letter-spacing:2px;font-weight:bold;color:#f4dca7}
-.art-3d{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#d7b56d33,transparent 35%),linear-gradient(135deg,#293b57,#121b2a)}
-.cube{width:54px;height:54px;position:relative;transform:rotate(-30deg) skew(4deg,4deg);background:linear-gradient(135deg,#f1d99d,#ad8642);box-shadow:12px 12px 0 #8e703b,24px 24px 0 #604e31;border-radius:5px;opacity:.95}
-.orbit{width:92px;height:92px;border:1px solid #d7b56d99;border-radius:50%;position:absolute;transform:rotate(-30deg) scaleY(.45)}
-.orbit:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#f2dba5;top:9px;left:12px;box-shadow:0 0 15px #f2dba5}
-.art-symbol{font-size:48px;color:var(--gold2);text-shadow:0 8px 25px #d7b56d55;z-index:1}
-.card-content{padding:16px;display:flex;flex-direction:column;flex:1}
-.pill{align-self:flex-start;font-size:9px;letter-spacing:1px;font-weight:800;padding:5px 9px;border-radius:20px;background:#d7b56d1c;color:var(--gold2);border:1px solid #d7b56d44}
-.pill.skill{background:#75413c33;border-color:#a65c554d;color:#ffc1b8}
-.card h3{color:#f5f3ed;font-size:17px;line-height:1.3;margin:12px 0 7px}
-.card p{color:var(--muted);font-size:13px;margin:0 0 12px}
-.price{font-weight:bold;font-size:15px;color:var(--gold2);margin-top:auto;padding:10px 0}
-.card a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:12px;font-weight:bold;color:#172031;background:linear-gradient(135deg,#efd99f,#c39a4c);border-radius:7px;padding:11px;margin-top:5px}
-.card a:hover{filter:brightness(1.1)}
-.notice{text-align:center;background:#272538;border:1px solid #5d4d3a;border-radius:12px;padding:15px;color:#e5d2a8;font-size:12px;margin-top:24px}
-.future{margin-top:45px;border:1px solid #6c5939;border-radius:18px;padding:28px;background:radial-gradient(ellipse at 90% 20%,#d7b56d1c,transparent 45%),linear-gradient(120deg,#1d293b,#121a28)}
-.future h2{color:var(--gold2);margin:0 0 7px;font-size:25px}
-.future p{color:var(--muted);font-size:13px}
-.future-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
-.future-item{min-height:115px;border:1px dashed #776746;border-radius:11px;padding:17px;background:#ffffff06}
-.future-item strong{display:block;color:#f2dba5;margin:8px 0 4px}
-.future-item span{font-size:12px;color:var(--muted)}
-.future-plus{font-size:24px;color:var(--gold)}
-.cta{margin-top:38px;border-radius:17px;padding:35px 22px;text-align:center;background:linear-gradient(125deg,#293b56,#111a2a);border:1px solid #6e5a39}
-.cta h2{font-size:27px;color:var(--gold2);margin:0 0 8px}
-.cta p{color:#c4ccda;font-size:14px}
-.cta .btn{margin-top:10px}
-footer{text-align:center;padding:25px 15px;background:#0a0f18;border-top:1px solid #29364b;color:#8793a7;font-size:12px}
-footer strong{color:var(--gold2)}
-[hidden]{display:none!important}
-@media(max-width:650px){
-header{padding:48px 0 42px}
-.topnote{font-size:9px}
-.intro{display:block;padding:20px}
-.intro-actions{margin-top:15px}
-.intro-actions .btn{flex:1}
-.section-head{align-items:start;flex-direction:column}
-.grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{min-height:300px}
+body{
+  margin:0;background:var(--bg);color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.6;
 }
-@media(max-width:420px){
-.wrap{padding:0 13px}
-.hero-actions .btn{width:100%}
-.grid{grid-template-columns:1fr}
-.card-art{height:130px}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(1160px,92%);margin:auto}
+header{
+  position:sticky;top:0;z-index:20;
+  background:rgba(11,16,32,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  min-height:72px;display:flex;align-items:center;
+  justify-content:space-between;gap:18px;
+}
+.brand{font-size:25px;font-weight:900;letter-spacing:3px;color:var(--gold)}
+.brand small{display:block;font-size:9px;letter-spacing:3px;color:var(--muted);font-weight:500}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;color:var(--muted)}
+.navlinks a:hover{color:var(--gold2)}
+.nav-cta,.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  border-radius:30px;padding:11px 18px;font-size:13px;
+  font-weight:700;transition:.2s;cursor:pointer;
+}
+.nav-cta,.btn-gold{background:var(--gold);color:#171717;border:1px solid var(--gold)}
+.btn-outline{border:1px solid var(--gold);color:var(--gold2);background:transparent}
+.btn-green{background:var(--green);color:#062b13;border:1px solid var(--green)}
+.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero{padding:76px 0 55px;overflow:hidden;position:relative}
+.hero:before{
+  content:"";position:absolute;width:450px;height:450px;border-radius:50%;
+  right:-130px;top:-190px;background:radial-gradient(circle,rgba(217,182,109,.19),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:17px 0}
+h1 span{color:var(--gold)}
+.hero p{max-width:610px;color:var(--muted);font-size:16px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.hero-art{
+  min-height:330px;border:1px solid rgba(217,182,109,.25);
+  border-radius:28px;background:
+  radial-gradient(circle at 50% 45%,rgba(217,182,109,.18),transparent 48%),
+  linear-gradient(145deg,#1a2942,#0e1527);
+  display:grid;place-items:center;position:relative;overflow:hidden;
+}
+.orbit{width:230px;height:230px;border:1px solid rgba(217,182,109,.5);border-radius:50%;display:grid;place-items:center;position:relative}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(217,182,109,.25);border-radius:50%}
+.orbit:before{inset:22px}.orbit:after{inset:-24px}
+.cube{
+  width:110px;height:110px;position:relative;transform:rotate(-30deg) skew(8deg,8deg);
+  background:linear-gradient(135deg,#f1d99c,#a77b36);
+  box-shadow:18px 18px 40px rgba(0,0,0,.4);
+}
+.cube:before{content:"";position:absolute;top:-28px;left:14px;width:100%;height:28px;background:#f6e3b7;transform:skew(-45deg)}
+.cube:after{content:"";position:absolute;right:-28px;top:-14px;width:28px;height:100%;background:#87612c;transform:skewY(-45deg)}
+.art-label{position:absolute;bottom:22px;color:var(--gold2);font-size:11px;letter-spacing:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px;max-width:570px}
+.stat{padding:15px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+.stat strong{display:block;color:var(--gold);font-size:22px}
+.stat span{font-size:11px;color:var(--muted)}
+section{padding:55px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 30px}
+.section-head h2{font-size:clamp(27px,4vw,40px);margin:8px 0}
+.section-head p{color:var(--muted);margin:0}
+.filter-wrap{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:25px 0 12px}
+.filter-btn{
+  border:1px solid var(--line);border-radius:30px;background:#121b2d;
+  color:var(--muted);padding:10px 18px;font-size:12px;font-weight:700;cursor:pointer;
+}
+.filter-btn.active,.filter-btn:hover{background:var(--gold);color:#171717;border-color:var(--gold)}
+.count{text-align:center;color:var(--muted);font-size:12px;margin:14px 0 25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+  background:linear-gradient(150deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;min-width:0;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(217,182,109,.55);box-shadow:0 16px 35px rgba(0,0,0,.22)}
+.card[hidden]{display:none!important}
+.card-art{
+  height:145px;display:grid;place-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(circle at center,rgba(217,182,109,.22),transparent 65%),#101a2d;
+  border-bottom:1px solid var(--line);
+}
+.art-symbol{font-size:44px;color:var(--gold2);font-weight:300;letter-spacing:2px}
+.art-caption{position:absolute;bottom:10px;right:13px;font-size:9px;letter-spacing:2px;color:rgba(242,217,157,.7)}
+.art-3d .art-symbol{font-size:55px;text-shadow:7px 8px 0 #765a2e,13px 14px 15px #000}
+.art-network{background:radial-gradient(circle,rgba(55,128,175,.25),transparent 65%),#101a2d}
+.art-learn{background:radial-gradient(circle,rgba(120,90,190,.25),transparent 65%),#101a2d}
+.card-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:9px;letter-spacing:1px;padding:4px 8px;border-radius:20px;border:1px solid rgba(217,182,109,.35);color:var(--gold2);text-transform:uppercase}
+.card h3{font-size:17px;line-height:1.3;margin:2px 0 8px}
+.card p{font-size:12px;color:var(--muted);margin:0 0 15px;flex:1}
+.price{font-size:19px;color:var(--gold2);font-weight:800;margin:0 0 14px}
+.price small{font-size:10px;color:var(--muted);font-weight:400}
+.card-actions{display:flex;gap:8px;flex-wrap:wrap}
+.card-actions .btn{flex:1;padding:10px 12px;font-size:11px}
+.note{font-size:11px;color:var(--muted);text-align:center;margin-top:22px}
+.future{background:linear-gradient(120deg,#17243b,#101729);border-block:1px solid var(--line)}
+.future-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.future h2{font-size:34px;margin:8px 0}
+.future p{color:var(--muted)}
+.future-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.future-item{padding:13px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025);font-size:12px;color:var(--gold2)}
+.about-box{
+  border:1px solid rgba(217,182,109,.25);border-radius:20px;
+  padding:30px;background:linear-gradient(145deg,#18243a,#101729);
+}
+.about-box h2{margin-top:0}
+.about-box p{color:var(--muted)}
+.contact{text-align:center}
+.contact-panel{
+  padding:35px 20px;border:1px solid rgba(217,182,109,.3);
+  border-radius:22px;background:radial-gradient(circle at top,rgba(217,182,109,.12),transparent 65%),#131d30;
+}
+.contact-panel h2{font-size:clamp(27px,4vw,38px);margin:0 0 8px}
+.contact-panel p{color:var(--muted)}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center}
+footer strong{color:var(--gold)}
+@media(max-width:850px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{min-height:260px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .future-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .nav{min-height:62px}
+  .navlinks{display:none}
+  .hero{padding:48px 0 35px}
+  .grid{grid-template-columns:1fr}
+  .stats{gap:7px}
+  .stat{padding:11px}
+  .stat strong{font-size:18px}
+  section{padding:42px 0}
+  .card-art{height:130px}
+  .future-list{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
 
 <body>
-<div class="topbar">
-<div class="wrap">
-<div class="logo">MYDIGI</div>
-<div class="topnote">DIGITAL SERVICES · APPS · SKILLS</div>
-</div>
-</div>
-
 <header>
-<div class="wrap">
-<div class="hero">
-<div class="eyebrow">THE MYDIGI EXPERIENCE</div>
-<h1>Your Online<br><span class="gold">Service Showroom</span></h1>
-<p>Welcome to MYDIGI. I'm Tapas Kumar Sahu, Founder of MYDIGI and CONFIDENT CLOSER.</p>
-<p>Practical digital services, apps and skill training — delivered online and remotely.</p>
-<div class="hero-actions">
-<a class="btn btn-gold" href="#services">Explore Services ↓</a>
-<a class="btn btn-whatsapp" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20a%20free%20Clarity%20Meet.">✆ Book Free Clarity Meet</a>
-</div>
-<div class="hero-bottom">
-<span>✦ ALL SERVICES ONLINE</span>
-<span>✦ REMOTE DELIVERY</span>
-<span>✦ PERSONAL GUIDANCE</span>
-</div>
-</div>
-</div>
+  <div class="container nav">
+    <a class="brand" href="#">MYDIGI<small>DIGITAL SERVICE SHOWROOM</small></a>
+    <nav class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#future">Coming Soon</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20to%20know%20about%20your%20services." target="_blank" rel="noopener">Enquire Now ↗</a>
+  </div>
 </header>
 
-<main class="wrap">
-<section class="intro">
-<div>
-<div class="section-kicker">YOUR FIRST STEP</div>
-<h2>Start with clarity</h2>
-<p><strong>Free Clarity Meet:</strong> 30-minute discussion to understand your requirement and suggest the right next step.</p>
-<p><strong>Action Plan:</strong> Entry plan from ₹299*.</p>
-</div>
-<div class="intro-actions">
-<a class="btn btn-whatsapp" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20a%20free%20Clarity%20Meet.">✆ Book Meet</a>
-<a class="btn btn-outline" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20please%20share%20the%20Action%20Plan.">Ask for Action Plan ↗</a>
-</div>
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">One digital showroom · Multiple solutions</div>
+      <h1>Make your next move.<br><span>Make it MYDIGI.</span></h1>
+      <p>Welcome to MYDIGI. I'm Tapas Kumar Sahu, Founder of MYDIGI and CONFIDENT CLOSER. Explore practical digital services, business support, construction solutions and learning opportunities — delivered online.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#services">Explore Services</a>
+        <a class="btn btn-outline" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20a%20free%20Clarity%20Meet." target="_blank" rel="noopener">Free Clarity Meet</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>23</strong><span>Service options</span></div>
+        <div class="stat"><strong>Online</strong><span>Remote delivery model</span></div>
+        <div class="stat"><strong>One-to-one</strong><span>Clarity & enquiry</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Abstract 3D digital showroom artwork">
+      <div class="orbit"><div class="cube"></div></div>
+      <div class="art-label">YOUR DIGITAL SOLUTION SPACE</div>
+    </div>
+  </div>
 </section>
 
 <section id="services">
-<div class="section-head">
-<div>
-<div class="section-kicker">EXPLORE OUR COLLECTION</div>
-<h2>Discover MYDIGI Services</h2>
-<p>Choose a service and connect directly with us.</p>
-</div>
-</div>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Explore the showroom</div>
+      <h2>Find the service you need</h2>
+      <p>Choose a category, explore the service and send an enquiry directly to MYDIGI.</p>
+    </div>
 
-<div class="filters" aria-label="Filter services">
-<button class="active" data-filter="all" aria-pressed="true">All Services</button>
-<button data-filter="app" aria-pressed="false">Apps</button>
-<button data-filter="skill" aria-pressed="false">Skill Training</button>
-<button data-filter="ci" aria-pressed="false">CI</button>
-<button data-filter="nci" aria-pressed="false">NCI</button>
-</div>
-<p class="service-count" id="serviceCount" aria-live="polite">Showing 23 services</p>
+    <div class="filter-wrap" role="group" aria-label="Filter services">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Services</button>
+      <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">Apps</button>
+      <button class="filter-btn" type="button" data-filter="skill" aria-pressed="false">Skill Training</button>
+      <button class="filter-btn" type="button" data-filter="ci" aria-pressed="false">CI</button>
+      <button class="filter-btn" type="button" data-filter="nci" aria-pressed="false">NCI</button>
+    </div>
+    <div class="count" id="serviceCount" aria-live="polite">Showing 23 of 23 services</div>
 
-<div class="grid" id="serviceGrid">
+    <div class="grid" id="serviceGrid">
 
-<article class="card" data-cat="app">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Digital business dashboard" loading="lazy"><span class="art-label">DIGITAL BUSINESS</span></div>
-<div class="card-content"><span class="pill">APP / MONTHLY</span><h3>MYDIGI DUKAN</h3><p>Simple digital storefront for your business.</p><div class="price">₹499/month</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20MYDIGI%20DUKAN.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="app">
+        <div class="card-art"><div class="art-symbol">01</div><div class="art-caption">DIGITAL STORE</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">App</span><span class="tag">Monthly</span></div>
+          <h3>MYDIGI DUKAN</h3>
+          <p>Your digital shop window to present products and services online and make it easier for customers to discover and enquire.</p>
+          <div class="price">₹499 <small>/ month</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20MYDIGI%20DUKAN." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="app">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="Digital payment service" loading="lazy"><span class="art-label">PAYMENT TRACKING</span></div>
-<div class="card-content"><span class="pill">APP / MONTHLY</span><h3>MYDIGI PAYMENT ASSURANCE</h3><p>Organise payment follow-ups and collection tracking.</p><div class="price">₹999/month</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20MYDIGI%20PAYMENT%20ASSURANCE.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="app">
+        <div class="card-art"><div class="art-symbol">02</div><div class="art-caption">PAYMENT FOLLOW-UP</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">App</span><span class="tag">Monthly</span></div>
+          <h3>MYDIGI PAYMENT ASSURANCE</h3>
+          <p>Organise payment follow-ups and keep customer payment communication more structured.</p>
+          <div class="price">₹999 <small>/ month</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20PAYMENT%20ASSURANCE." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="app">
-<div class="card-art art-3d"><div class="cube"></div><div class="orbit"></div><span class="art-label">SITE MANAGEMENT</span></div>
-<div class="card-content"><span class="pill">APP / MONTHLY</span><h3>MYDIGI SITE</h3><p>Simple site operations and work tracking.</p><div class="price">₹1,999/month</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20MYDIGI%20SITE.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="app">
+        <div class="card-art"><div class="art-symbol">03</div><div class="art-caption">SITE MANAGEMENT</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">App</span><span class="tag">Monthly</span></div>
+          <h3>MYDIGI SITE</h3>
+          <p>A digital support solution to organise site-related information, tasks and follow-up activities.</p>
+          <div class="price">₹1,999 <small>/ month</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20MYDIGI%20SITE." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="app">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Online learning" loading="lazy"><span class="art-label">ONLINE LEARNING</span></div>
-<div class="card-content"><span class="pill">APP / MONTHLY</span><h3>MYDIGI LEARN</h3><p>Online learning and knowledge-sharing support.</p><div class="price">₹799/month</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20MYDIGI%20LEARN.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="app skill">
+        <div class="card-art art-learn"><div class="art-symbol">04</div><div class="art-caption">LEARNING SPACE</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">App</span><span class="tag">Monthly</span><span class="tag">Learning</span></div>
+          <h3>MYDIGI LEARN</h3>
+          <p>A digital learning space for knowledge sharing, skill development and practical learning support.</p>
+          <div class="price">₹799 <small>/ month</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20MYDIGI%20LEARN." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Architectural drawing" loading="lazy"><span class="art-label">2D DESIGN</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>Aapka Naksha 2D</h3><p>2D plan support for your project.</p><div class="price">₹999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Aapka%20Naksha%202D.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci">
+        <div class="card-art art-3d"><div class="art-symbol">2D</div><div class="art-caption">PLAN VISUALISATION</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>Aapka Naksha 2D</h3>
+          <p>2D plan-related support to help you understand and present your space requirements.</p>
+          <div class="price">₹999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20Aapka%20Naksha%202D." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="3D residential interior" loading="lazy"><span class="art-label">3D VISUALISATION</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>Aapka Naksha 3D + Vastu</h3><p>3D visualisation and Vastu-related plan discussion.</p><div class="price">₹2,499*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Aapka%20Naksha%203D%20plus%20Vastu.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci">
+        <div class="card-art art-3d"><div class="art-symbol">3D</div><div class="art-caption">3D SPACE VIEW</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>Aapka Naksha 3D + Vastu</h3>
+          <p>3D visualisation support with Vastu-oriented inputs for better space understanding.</p>
+          <div class="price">₹2,499 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20Aapka%20Naksha%203D%20and%20Vastu." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci skill">
-<div class="card-art art-3d"><div class="orbit"></div><div class="art-symbol">✦</div><span class="art-label">PREPARATION</span></div>
-<div class="card-content"><span class="pill skill">SKILL TRAINING</span><h3>Be Prepared</h3><p>Preparation support for construction work and decisions.</p><div class="price">₹1,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Be%20Prepared.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci skill">
+        <div class="card-art"><div class="art-symbol">07</div><div class="art-caption">PROJECT READINESS</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span><span class="tag">Skill</span></div>
+          <h3>Be Prepared</h3>
+          <p>Preparation support to help you plan project requirements and understand the next steps before execution.</p>
+          <div class="price">₹1,999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20Be%20Prepared." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction site" loading="lazy"><span class="art-label">PROJECT CLARITY</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>KYG</h3><p>Know Your Ground — project understanding and clarity.</p><div class="price">₹1,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20KYG.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci">
+        <div class="card-art"><div class="art-symbol">KYG</div><div class="art-caption">KNOW YOUR GAPS</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>KYG</h3>
+          <p>Know Your Gaps: identify missing information, coordination issues and possible execution gaps.</p>
+          <div class="price">₹1,999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20to%20know%20about%20KYG." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci skill">
-<div class="card-art art-3d"><div class="cube"></div><span class="art-label">SITE DISCIPLINE</span></div>
-<div class="card-content"><span class="pill skill">SKILL TRAINING</span><h3>Site Anusasan</h3><p>Practical site discipline and coordination guidance.</p><div class="price">₹1,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Site%20Anusasan.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci skill">
+        <div class="card-art"><div class="art-symbol">09</div><div class="art-caption">SITE DISCIPLINE</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span><span class="tag">Skill</span></div>
+          <h3>Site Anusasan</h3>
+          <p>Practical site discipline and process support for more organised construction execution.</p>
+          <div class="price">₹1,999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20am%20interested%20in%20Site%20Anusasan." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Building project" loading="lazy"><span class="art-label">WORK UNDERSTANDING</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>KYW</h3><p>Know Your Work — understand work scope and execution.</p><div class="price">₹2,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20KYW.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci">
+        <div class="card-art"><div class="art-symbol">KYW</div><div class="art-caption">KNOW YOUR WORK</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>KYW</h3>
+          <p>Know Your Work: improve clarity about work scope, responsibilities and project activities.</p>
+          <div class="price">₹2,999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20to%20know%20about%20KYW." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Maintenance and repair" loading="lazy"><span class="art-label">CARE & MAINTENANCE</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>Maintenance Repair &amp; Care</h3><p>Remote support to organise maintenance and repair needs.</p><div class="price">₹999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Maintenance%20Repair%20and%20Care.">Enquire on WhatsApp →</a></div>
-</article>
+      <article class="card" data-cat="ci">
+        <div class="card-art"><div class="art-symbol">11</div><div class="art-caption">CARE & MAINTENANCE</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>Maintenance Repair &amp; Care</h3>
+          <p>Support for identifying maintenance needs, organising repair requirements and planning follow-ups.</p>
+          <div class="price">₹999 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20need%20Maintenance%20Repair%20and%20Care." target="_blank" rel="noopener">Enquire</a></div>
+        </div>
+      </article>
 
-<article class="card" data-cat="ci">
-<div class="card-art art-3d"><div class="orbit"></div><div class="art-symbol">⌂</div><span class="art-label">REMOTE PMC</span></div>
-<div class="card-content"><span class="pill">CI</span><h3>Third Eye Remote PMC</h3><p>Remote project monitoring and execution-gap support.</p><div class="price">₹12,000*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Third%20Eye%20Remote%20PMC.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci skill">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Business communication" loading="lazy"><span class="art-label">COMMUNICATION</span></div>
-<div class="card-content"><span class="pill skill">SKILL TRAINING</span><h3>Sales ki Bhasha</h3><p>Build clear, confident customer communication.</p><div class="price">₹1,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Sales%20ki%20Bhasha.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci">
-<div class="card-art art-3d"><div class="cube"></div><span class="art-label">EXECUTION CLARITY</span></div>
-<div class="card-content"><span class="pill">CI + NCI</span><h3>CEGPA</h3><p>Clarity and execution-gap prevention assistance.</p><div class="price">₹999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20CEGPA.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Team planning" loading="lazy"><span class="art-label">FOLLOW-UP SUPPORT</span></div>
-<div class="card-content"><span class="pill">CI + NCI</span><h3>ANGAD Follow Up</h3><p>Structured follow-up support for pending actions.</p><div class="price">₹999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20ANGAD%20Follow%20Up.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci">
-<div class="card-art art-3d"><div class="orbit"></div><div class="art-symbol">◎</div><span class="art-label">ACTION & ACCOUNTABILITY</span></div>
-<div class="card-content"><span class="pill">CI + NCI</span><h3>ANGAD</h3><p>Organised action and accountability support.</p><div class="price">₹4,999*</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20ANGAD.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci">
-<div class="card-art"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Lead generation and business meeting" loading="lazy"><span class="art-label">LEAD GENERATION</span></div>
-<div class="card-content"><span class="pill">CI + NCI</span><h3>Lead Generation Automation</h3><p>Organise and automate your lead generation process.</p><div class="price">₹9,999* onwards</div><a href="https://wa.me/917894531187?text=I%20am%20interested%20in%20Lead%20Generation%20Automation.">Enquire on WhatsApp →</a></div>
-</article>
-
-<article class="card" data-cat="ci nci">
-<div class="card-art art-3d">
+      <article class="card" data-cat="ci">
+        <div class="card-art art-network"><div class="art-symbol">12</div><div class="art-caption">REMOTE PMC</div></div>
+        <div class="card-body">
+          <div class="tags"><span class="tag">CI</span></div>
+          <h3>Third Eye Remote PMC</h3>
+          <p>Remote construction project monitoring and execution-gap support to help clients improve coordination and reduce rework.</p>
+          <div class="price">₹12,000 <small>*</small></div>
+          <div class="card-actions"><a class="btn btn-gold" href="https://wa.me/917894531187?text=Hello%20MYDIGI%2C%20I%20want%20Third%
